@@ -9,7 +9,7 @@ from sklearn.ensemble import IsolationForest
 from sklearn.preprocessing import MinMaxScaler
 
 TOPIC = "system-metrics"
-WINDOW = 120 # keep last N samples for (re)training
+WINDOW = 120            # keep last N samples for (re)training
 REFIT_EVERY = 10        # retrain IF every N messages after warmup
 MIN_TRAIN_SIZE = 10     # start predicting after this many samples
 CONTAM = 0.05           # expected anomaly fraction

@@ -79,7 +79,7 @@ while True:
 
     # Data Table with highlights
     with table.container():
-        st.subheader("Recent Samples")
+        st.subheader("Recent Samples (red rows are anomalies)")
         styled = df.tail(120).style.apply(highlight_anomalies, axis=1)
         st.dataframe(styled, use_container_width=True)
 
